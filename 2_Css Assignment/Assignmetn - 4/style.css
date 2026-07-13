@@ -1,0 +1,229 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+.container {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+/* --- SECTION 1 STYLES --- */
+.header-yellow-green {
+    background: linear-gradient(to right, #ff0000 0%, #7d9000 30%, #ccff00 100%);
+    text-align: center;
+    padding: 8px;
+    font-size: 20px;
+    border: 2px solid #000;
+}
+
+.nav-box {
+    background-color: #40e0d0;
+    border: 2px solid #ff0000;
+    border-radius: 20px;
+    width: 45%;
+    margin: 15px auto;
+    padding: 10px;
+}
+
+.nav-box ul {
+    list-style: none;
+    text-align: center;
+}
+
+.nav-box ul li {
+    font-weight: bold;
+    margin: 4px 0;
+    font-size: 15px;
+}
+
+.nav-box ul li a {
+    color: #000;
+    text-decoration: underline;
+}
+
+.offerings-grid-container {
+    background-color: #7ffd4d;
+    border: 2px solid #002f6c;
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.left-box-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 25%;
+}
+
+.lorem-box {
+    background-color: #00ffff;
+    border: 2px solid #008000;
+    border-radius: 15px;
+    padding: 15px;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.4;
+    color: #000;
+}
+
+.split-right {
+    width: 23%;
+}
+
+.independent-right {
+    width: 23%;
+    border-radius: 12px;
+}
+
+/* --- SECTION 2 STYLES --- */
+.header-red-yellow {
+    background: linear-gradient(to right, #ff0000 0%, #e5b800 50%, #ff0000 100%);
+    text-align: center;
+    padding: 8px;
+    font-size: 20px;
+    border: 2px solid #000;
+}
+
+.performer-gradient-bg {
+    background: linear-gradient(to right, #008000 0%, #00ffff 50%, #008000 100%);
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 2px solid #000;
+    border-top: none;
+}
+
+.performer-card {
+    background-color: #ffff00;
+    border: 3px solid #ff0000;
+    border-radius: 12px;
+    width: 22%;
+    padding: 20px 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.performer-card a {
+    color: #8b0000;
+    text-decoration: underline;
+}
+
+.performer-card .score {
+    color: #ff0000;
+    margin: 15px 0;
+}
+
+.performer-card .college {
+    color: #8b0000;
+    text-decoration: underline;
+}
+
+/* --- SECTION 3 STYLES --- */
+.career-table-wrapper {
+    border: 2px solid #000;
+    width: 65%; /* Adjusted as it takes partial width in screenshot */
+}
+
+.career-header {
+    background-color: #ff0000;
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px;
+    border-bottom: 2px solid #000;
+    letter-spacing: 1px;
+}
+
+.career-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1.2fr 1.5fr 1.1fr;
+    grid-template-rows: auto auto;
+}
+
+.grid-item {
+    padding: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    border-right: 2px solid #e0e0e0;
+    border-bottom: 2px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.cell-green {
+    background-color: #90ee90;
+    color: #fff;
+}
+
+.cell-light-blue {
+    background-color: #add8e6;
+    color: #fff;
+}
+
+.cell-dark-blue {
+    background-color: #0000ff;
+    color: #fff;
+}
+
+.cell-orange {
+    background-color: #ffa500;
+    color: #fff;
+    grid-column: 1 / span 3;
+    text-align: left;
+    align-items: flex-start;
+    font-weight: normal;
+    font-size: 16px;
+    border-right: 2px solid #000;
+}
+
+.cell-black-list {
+    background-color: #000000;
+    color: #fff;
+    grid-column: 4;
+    grid-row: 1 / span 2;
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 12px;
+    border-right: none;
+}
+
+.cell-black-list ol {
+    list-style: none;
+}
+
+.cell-black-list li {
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.cell-black-list a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.career-footer {
+    background-color: #00ffff;
+    color: #000;
+    text-align: center;
+    font-weight: bold;
+    padding: 6px;
+    font-size: 16px;
+    border-top: 2px solid #000;
+}

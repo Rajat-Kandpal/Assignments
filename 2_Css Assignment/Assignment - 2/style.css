@@ -1,0 +1,178 @@
+/* General Page Styling */
+body {
+    font-family: 'Georgia', serif;
+    background-color: #ffffff;
+    margin: 20px;
+    padding: 0;
+}
+
+/* ---------------------------------------------------
+   Top Section (Blue Border & Cards)
+--------------------------------------------------- */
+
+.main-border-container {
+    border: 5px solid #0000ff;
+    padding: 20px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+/* Header Text Styles */
+.header-banner {
+    border: 2px solid #0000ff;
+    width: 40%;
+    margin: 0 auto 30px auto;
+    text-align: center;
+    padding: 10px;
+}
+
+.header-banner h1 {
+    color: #4b0082;
+    font-size: 20px;
+    margin: 5px 0;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* 4 Cards Grid Layout (2 Columns) */
+.cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 10%; /* Vertically 40px, Horizontally 10% space */
+    padding: 10px;
+}
+
+/* Common Card Styling */
+.card {
+    border: 4px solid #cc0033; /* Crimson/Red Border */
+    border-radius: 10px;
+    padding: 15px;
+    min-height: 150px;
+    box-sizing: border-box;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Utility classes for Cards */
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+.text-uppercase { text-transform: uppercase; }
+.text-red { color: #cc0033; }
+
+/* Rate Us Form Elements */
+.rate-us-box {
+    margin-top: 15px;
+}
+
+.rate-us-box label {
+    display: block;
+    color: #4b0082;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.rate-us-box input[type="text"] {
+    width: 150px;
+    border: 2px solid #4b0082;
+    border-radius: 15px;
+    height: 20px;
+    outline: none;
+    text-align: center;
+}
+
+.submit-section {
+    margin-top: 10px;
+}
+
+.submit-label {
+    display: block;
+    color: #4b0082;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.submit-btn {
+    background-color: #4b0082;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 3px 10px;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+/* ---------------------------------------------------
+   Bottom Section (Green & Yellow Backgrounds)
+--------------------------------------------------- */
+
+.store-items-section {
+    background-color: #7cbd41; /* Green Background */
+    border: 4px solid #005533;
+    padding: 20px;
+    text-align: center;
+}
+
+.store-title {
+    color: #cc0033;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Fruits & Vegetables Layout */
+.categories-container {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffff00; /* Yellow Background */
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.category-block {
+    width: 48%;
+}
+
+.category-block h3 {
+    color: #000000;
+    margin: 0;
+    font-size: 18px;
+}
+
+.purple-line {
+    border: 0;
+    height: 2px;
+    background-color: #4b0082;
+    width: 90%;
+    margin: 10px auto;
+}
+
+.category-block p {
+    font-size: 12px;
+    font-style: italic;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+/* Other Items Layout */
+.other-items-block {
+    background-color: #ffff00; /* Yellow Background */
+    padding: 20px;
+    margin: 0 40px; /* Side spacing like image */
+}
+
+.other-items-block h3 {
+    color: #cc0033;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.other-items-block p {
+    font-size: 12px;
+    font-style: italic;
+    font-weight: bold;
+    line-height: 1.8;
+    margin: 5px 0;
+}

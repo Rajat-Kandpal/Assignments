@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS A-1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #ffffff;
+        }
+        
+        /* Heading Styles */
+        .main-heading {
+            color: red;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .sub-heading {
+            color: limegreen;
+            font-style: italic;
+            font-size: 24px;
+            margin-top: 20px;
+        }
+
+        .section-heading {
+            color: red;
+            font-size: 32px;
+            font-weight: bold;
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+
+        /* List Styles */
+        ol {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        ul {
+            color: brown;
+            font-size: 18px;
+            line-height: 1.5;
+            letter-spacing: 2px; /* Image me letter spacing thodi zyada hai */
+        }
+
+        /* Text Block Styles */
+        .desc-text {
+            color: brown;
+            font-size: 18px;
+            line-height: 1.5;
+            margin-top: 25px;
+        }
+
+        .small-text {
+            color: red;
+            font-size: 10px;
+            margin-top: 20px;
+        }
+
+        .italic-text {
+            color: brown;
+            font-style: italic;
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+        /* Utility Styles */
+        .highlight {
+            background-color: yellow;
+        }
+        
+        .btn-link {
+            background-color: yellow;
+            color: blue;
+            text-decoration: underline;
+            font-size: 16px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-heading">This is 1st CSS Assignment</div>
+    <hr>
+
+    <div class="sub-heading">What is CSS ?</div>
+    
+    <ol>
+        <li>CSS stands for Cascading Style Sheet</li>
+        <li>CSS describes how HTML, elements are to be displayed on screen,paper,or in othe media.</li>
+        <li><del>CSS is not necessary</del> <span class="highlight">CSS saves a lot of work.</span> It can contol the layout of multiple web pages all at once</li>
+        <li><u><i>External stylesheet are stored in CSS files</i></u></li>
+    </ol>
+
+    <div class="section-heading">CSS can be added to HTML documents in 3 ways:</div>
+
+    <ul>
+        <li>I n l i n e - b y u s i n g t h e s t y l e a t t r i b u t e i n s i d e H T M L e l e m e n t s l</li>
+        <li>E x t e r n a l - b y u s i n g a s t y l e e l e m n t i n t h e h e a d s e c t i o n</li>
+        <li>E x t e r n a l - b y u s i n g a l i n k e l e m e n t t y o l i n k t o a n e x t e r n a l C S S f i l e</li>
+        <li>T h e m o s t c o m m o n w a y t o a d d C S S . i s t o k e e p t h e s t y l e s i n e x t e r n a l C S S f i l e s . h o w e v e r , <span class="highlight">i n t h i s t u t i t o r i a l w e w i l l u s e i n l i n e a n d i n t e r n a l s t y l e s ,</span> b e c a u s e t h i s i s e a s i e r t o d e m o n s t r a t e , a n d e a s i e r f o r y o u t o t r y i t y o u r s e l f</li>
+    </ul>
+
+    <div class="desc-text">
+        When comparing CSS class vs ID,the differnce is that CSS class applies a style to multiple elements.ID, on the other hand,applies a style to one unique element. ID is also special in that you can use a special URL.to link directly to an element and it's used by JavaSript.
+    </div>
+
+    <div class="small-text">
+        In CSS, selectors are used to target a specific element or range of elements on a webpage. Once an element has been targeted, a style or set of styles can be applied to the elements.
+    </div>
+
+    <div class="italic-text">
+        There is a wide range of selectors avialable.Two of the most commonly used are class and ID. Both are used to target elements to which a style should be applied
+    </div>
+
+    <a href="https://monkeytype.com/" class="btn-link">Click here to visit a website</a>
+
+</body>
+</html>

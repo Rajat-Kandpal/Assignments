@@ -1,0 +1,106 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar Main Container */
+.navbar {
+    background-color: #7952b3; /* Target Purple Color */
+    height: 56px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05), inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* Left Section Alignments */
+.nav-left {
+    display: flex;
+    align-items: center;
+}
+
+/* Logo (White Box with Purple B) */
+.logo-box {
+    background-color: #ffffff;
+    color: #7952b3;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 22px;
+    margin-right: 1.5rem;
+    cursor: pointer;
+}
+
+/* Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.2rem;
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.2s ease-in-out;
+}
+
+/* Active Link (Docs in Screenshot) */
+.nav-links a.active, 
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+/* Right Section Alignments */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* Social Icons Section */
+.social-icons {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.social-icons a {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.social-icons a:hover {
+    color: #ffffff;
+}
+
+/* Download Button */
+.download-btn {
+    color: #ffe484; /* Soft Yellow text */
+    border: 1px solid #ffe484;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+.download-btn:hover {
+    background-color: #ffe484;
+    color: #7952b3;
+}
