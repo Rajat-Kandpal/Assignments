@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Google Calculator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+  <div class="bg-white rounded-2xl shadow-xl w-full max-w-xs p-5 border border-gray-200">
+    <div class="mb-4">
+      <div id="previous-op" class="text-right text-gray-400 text-sm h-5 font-mono"></div>
+      <input id="calc-display" type="text" readonly value="0" class="w-full text-right text-3xl font-semibold text-gray-800 focus:outline-none font-mono">
+    </div>
+
+    <div class="grid grid-cols-4 gap-2.5">
+      <button class="action-btn p-3 bg-gray-200 text-gray-700 font-medium rounded-lg hover:bg-gray-300" data-action="clear">AC</button>
+      <button class="action-btn p-3 bg-gray-200 text-gray-700 font-medium rounded-lg hover:bg-gray-300" data-action="delete">DEL</button>
+      <button class="action-btn p-3 bg-gray-200 text-gray-700 font-medium rounded-lg hover:bg-gray-300" data-action="%">%</button>
+      <button class="action-btn p-3 bg-blue-50 text-blue-600 font-bold rounded-lg hover:bg-blue-100" data-action="/">÷</button>
+
+      <button class="num-btn p-3 bg-gray-50 text-gray-800 font-medium rounded-lg hover:bg-gray-100">7</button>
+      <button class="num-btn p-3 bg-gray-50 text-gray-800 font-medium rounded-lg hover:bg-gray-100">8</button>
+      <button class="num-btn p-3 bg-gray-50 text-gray-800 font-medium rounded-lg hover:bg-gray-100">9</button>
+      <button class="action-btn p-3 bg-blue-50 text-blue-600 font-bold rounded-lg hover:bg-blue-100" data-action="*">×</button>
+
+      <button class="num-btn p-3 bg-gray-50 text-gray-800 font-medium rounded-lg hover:bg-gray-100">4</button>
+      <button class="num-btn p-3 bg-gray-50 text-gray-800 font-medium rounded-lg hover:bg-gray-100">5</button>
+      <button class="num-btn p-3 bg-gray-50 text-gray-800 font-medium rounded-lg hover:bg-gray-100">6</button>
+      <button class="action-btn p-3 bg-blue-50 text-blue-600 font-bold rounded-lg hover:bg-blue-100" data-action="-">−</button>
+
+      <button class="num-btn p-3 bg-gray-50 text-gray-800 font-medium rounded-lg hover:bg-gray-100">1</button>
+      <button class="num-btn p-3 bg-gray-50 text-gray-800 font-medium rounded-lg hover:bg-gray-100">2</button>
+      <button class="num-btn p-3 bg-gray-50 text-gray-800 font-medium rounded-lg hover:bg-gray-100">3</button>
+      <button class="action-btn p-3 bg-blue-50 text-blue-600 font-bold rounded-lg hover:bg-blue-100" data-action="+">+</button>
+
+      <button class="num-btn p-3 bg-gray-50 text-gray-800 font-medium rounded-lg hover:bg-gray-100 col-span-2">0</button>
+      <button class="num-btn p-3 bg-gray-50 text-gray-800 font-medium rounded-lg hover:bg-gray-100">.</button>
+      <button class="action-btn p-3 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-700" data-action="equals">=</button>
+    </div>
+  </div>
+
+  
+  <script src="calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Registration</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 py-10 px-4">
+  <div class="max-w-2xl mx-auto bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+    <div class="mb-6 pb-4 border-b border-gray-100">
+      <h1 class="text-xl font-bold text-gray-900">Employee Registration Portal</h1>
+    </div>
+
+    <form id="emp-registration-form" novalidate class="space-y-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-semibold mb-1">Employee ID *</label>
+          <input type="text" id="empId" placeholder="EMP-1024" class="w-full text-xs p-2.5 border rounded-lg focus:outline-none">
+          <p class="text-red-500 text-[11px] mt-1 hidden" id="err-empId">Format: 'EMP-' + digits</p>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Full Name *</label>
+          <input type="text" id="fullName" placeholder="Rajat" class="w-full text-xs p-2.5 border rounded-lg focus:outline-none">
+          <p class="text-red-500 text-[11px] mt-1 hidden" id="err-fullName">Min 3 chars, start with capital</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-semibold mb-1">Email *</label>
+          <input type="email" id="email" class="w-full text-xs p-2.5 border rounded-lg focus:outline-none">
+          <p class="text-red-500 text-[11px] mt-1 hidden" id="err-email">Valid email required</p>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Mobile *</label>
+          <input type="text" id="mobile" class="w-full text-xs p-2.5 border rounded-lg focus:outline-none">
+          <p class="text-red-500 text-[11px] mt-1 hidden" id="err-mobile">10 digits required</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div>
+          <label class="block text-xs font-semibold mb-1">Department *</label>
+          <select id="department" class="w-full text-xs p-2.5 border rounded-lg focus:outline-none bg-white">
+            <option value="">Select</option><option value="IT">IT</option>
+          </select>
+          <p class="text-red-500 text-[11px] mt-1 hidden" id="err-department">Required</p>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Designation *</label>
+          <input type="text" id="designation" class="w-full text-xs p-2.5 border rounded-lg focus:outline-none">
+          <p class="text-red-500 text-[11px] mt-1 hidden" id="err-designation">Required</p>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Date of Joining *</label>
+          <input type="date" id="doj" class="w-full text-xs p-2.5 border rounded-lg focus:outline-none">
+          <p class="text-red-500 text-[11px] mt-1 hidden" id="err-doj">Required</p>
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-xs font-semibold mb-1">Salary *</label>
+        <input type="number" id="salary" class="w-full text-xs p-2.5 border rounded-lg focus:outline-none">
+        <p class="text-red-500 text-[11px] mt-1 hidden" id="err-salary">Must be positive number</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-semibold mb-1">Password *</label>
+          <input type="password" id="password" class="w-full text-xs p-2.5 border rounded-lg focus:outline-none">
+          <p class="text-red-500 text-[11px] mt-1 hidden" id="err-password">Strong password required</p>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Confirm Password *</label>
+          <input type="password" id="confirmPassword" class="w-full text-xs p-2.5 border rounded-lg focus:outline-none">
+          <p class="text-red-500 text-[11px] mt-1 hidden" id="err-confirmPassword">Must match</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-semibold mb-1">Photo (JPG/PNG < 2MB) *</label>
+          <input type="file" id="profilePhoto" class="w-full text-xs">
+          <p class="text-red-500 text-[11px] mt-1 hidden" id="err-photo">Valid image required</p>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Resume (PDF) *</label>
+          <input type="file" id="resume" class="w-full text-xs">
+          <p class="text-red-500 text-[11px] mt-1 hidden" id="err-resume">PDF required</p>
+        </div>
+      </div>
+
+      <div>
+        <label class="flex items-center space-x-2">
+          <input type="checkbox" id="terms">
+          <span class="text-xs">Accept Terms *</span>
+        </label>
+        <p class="text-red-500 text-[11px] mt-1 hidden" id="err-terms">Required</p>
+      </div>
+
+      <button type="submit" class="w-full mt-4 py-2 bg-blue-600 text-white font-semibold text-xs rounded-lg">Register</button>
+    </form>
+  </div>
+
+  <!-- JS Link -->
+  <script src="registration.js"></script>
+</body>
+</html>

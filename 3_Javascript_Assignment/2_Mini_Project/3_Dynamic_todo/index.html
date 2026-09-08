@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Minor Feature Suite</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' }</script>
+</head>
+<body class="bg-gray-100 text-gray-900 min-h-screen p-6 transition-colors duration-200">
+  <div class="max-w-4xl mx-auto space-y-6">
+    
+    <!-- Dark Mode & Color Picker -->
+    <div class="bg-white dark:bg-gray-800 p-4 rounded-xl shadow border border-gray-200 dark:border-gray-700 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center space-x-3">
+        <label for="bg-color-picker" class="text-sm font-semibold dark:text-white">Accent Palette:</label>
+        <input type="color" id="bg-color-picker" value="#3b82f6" class="h-9 w-12 rounded cursor-pointer border-0 bg-transparent">
+        <span id="hex-label" class="text-xs font-mono text-gray-500 dark:text-gray-400">#3b82f6</span>
+      </div>
+      <button id="dark-toggle-btn" class="px-4 py-2 bg-gray-200 dark:bg-gray-700 dark:text-white text-sm font-medium rounded-lg hover:bg-gray-300 transition">
+        Toggle Dark Mode
+      </button>
+    </div>
+
+    <!-- Keyboard Detector -->
+    <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow border border-gray-200 dark:border-gray-700">
+      <h2 class="font-bold text-gray-800 dark:text-white text-base mb-2">Live Keyboard Detector</h2>
+      <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Press any keyboard key to inspect its event metadata.</p>
+      <div class="grid grid-cols-3 gap-3 text-center">
+        <div class="p-3 bg-gray-50 dark:bg-gray-900 rounded-lg">
+          <div class="text-xs text-gray-400 uppercase">Key</div>
+          <div id="key-val" class="text-lg font-bold text-blue-600 dark:text-blue-400 font-mono">-</div>
+        </div>
+        <div class="p-3 bg-gray-50 dark:bg-gray-900 rounded-lg">
+          <div class="text-xs text-gray-400 uppercase">Code</div>
+          <div id="code-val" class="text-lg font-bold text-blue-600 dark:text-blue-400 font-mono">-</div>
+        </div>
+        <div class="p-3 bg-gray-50 dark:bg-gray-900 rounded-lg">
+          <div class="text-xs text-gray-400 uppercase">KeyCode</div>
+          <div id="keycode-val" class="text-lg font-bold text-blue-600 dark:text-blue-400 font-mono">-</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dynamic TODO List -->
+    <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow border border-gray-200 dark:border-gray-700">
+      <h2 class="font-bold text-gray-800 dark:text-white text-base mb-3">Dynamic Task List</h2>
+      <form id="todo-form" class="flex gap-2 mb-4">
+        <input id="todo-input" type="text" placeholder="Add a new pending task..." required class="flex-1 px-4 py-2 text-sm border rounded-lg dark:bg-gray-700 dark:border-gray-600 dark:text-white focus:outline-none">
+        <button type="submit" class="px-4 py-2 bg-blue-600 text-white text-sm font-medium rounded-lg hover:bg-blue-700">Add Task</button>
+      </form>
+      <ul id="todo-list" class="space-y-2"></ul>
+    </div>
+
+  </div>
+
+
+  <script src="utilities.js"></script>
+</body>
+</html>

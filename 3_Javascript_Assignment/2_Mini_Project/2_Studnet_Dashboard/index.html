@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 min-h-screen p-8">
+  <div class="max-w-4xl mx-auto">
+    <div class="flex items-center justify-between mb-8 pb-4 border-b border-gray-200">
+      <div>
+        <h1 class="text-2xl font-bold text-gray-800">Student Directory</h1>
+        <p class="text-sm text-gray-500">6 Enrolled Candidates</p>
+      </div>
+      <button id="highlight-btn" class="px-5 py-2.5 bg-indigo-600 text-white font-medium text-sm rounded-lg hover:bg-indigo-700 transition duration-150 shadow-sm">
+        Highlight Students
+      </button>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="card p-5 bg-white">
+        <h3 class="font-bold text-gray-800 text-lg">Aman Sharma</h3>
+        <p class="text-sm text-gray-500 mt-1">Course: B.Tech Computer Science</p>
+      </div>
+      <div class="card p-5 bg-white">
+        <h3 class="font-bold text-gray-800 text-lg">Priya Nair</h3>
+        <p class="text-sm text-gray-500 mt-1">Course: Data Science & AI</p>
+      </div>
+      <div class="card p-5 bg-white">
+        <h3 class="font-bold text-gray-800 text-lg">Rohan Verma</h3>
+        <p class="text-sm text-gray-500 mt-1">Course: Full Stack Development</p>
+      </div>
+      <div class="card p-5 bg-white">
+        <h3 class="font-bold text-gray-800 text-lg">Sneha Kapoor</h3>
+        <p class="text-sm text-gray-500 mt-1">Course: Cloud Computing</p>
+      </div>
+      <div class="card p-5 bg-white">
+        <h3 class="font-bold text-gray-800 text-lg">Deepak Joshi</h3>
+        <p class="text-sm text-gray-500 mt-1">Course: Cyber Security</p>
+      </div>
+      <div class="card p-5 bg-white">
+        <h3 class="font-bold text-gray-800 text-lg">Ananya Patel</h3>
+        <p class="text-sm text-gray-500 mt-1">Course: UI/UX System Design</p>
+      </div>
+    </div>
+  </div>
+
+  
+  <script src="dashboard.js"></script>
+</body>
+</html>
